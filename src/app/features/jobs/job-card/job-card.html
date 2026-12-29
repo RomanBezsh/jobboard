@@ -1,0 +1,17 @@
+<div class="p-6 rounded-2xl border border-solid bg-white gap-4">
+  <div class="flex flex-row">
+    <div class="flex flex-row gap-2">
+      <img
+        [ngSrc]="job().companyLogo ?? '/images/default-logo.png'"
+        [alt]="job().company"
+        width="48"
+        height="48"
+        class="w-12 h-12 shrink-0 rounded-xl object-cover"
+      />
+      <div class="flex flex-col">
+        <h2 class="font-semibold text-lg">{{ job().title }}</h2>
+        <p class="text-sm">{{ job().company }}</p>
+      </div>
+    </div>
+  </div>
+</div>
